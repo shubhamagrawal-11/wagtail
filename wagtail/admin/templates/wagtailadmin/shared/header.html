@@ -72,7 +72,7 @@
                 {% if action_url %}
                     <div class="actionbutton">
                         {% with action_icon|default:'plus' as action_icon_name %}
-                            <a href="{{ action_url }}" class="button bicolor button--icon">{% icon name=action_icon_name wrapped=1 %}{{ action_text|capfirst }}</a>
+                            <a href="{{ action_url }}" class="button bicolor button--icon" title="Create a new item">{% icon name=action_icon_name wrapped=1 %}{{ action_text|capfirst }}</a>
                         {% endwith %}
                     </div>
                 {% endif %}
