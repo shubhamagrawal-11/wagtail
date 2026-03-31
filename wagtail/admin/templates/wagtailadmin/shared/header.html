@@ -58,7 +58,7 @@
                     {% endfor %}
                     {% comment %}Add an initial disabled & hidden submit button so that pressing 'enter' will not submit form. Reload not required as the content is dynamically loaded.{% endcomment %}
                     <div class="w-sr-only"><input disabled type="submit" aria-hidden="true"/></div>
-                    <div class="submit w-sr-only"><input type="submit" value="Search" class="button" /></div>
+                    <div class="submit w-sr-only"><input type="submit" value="Search content" class="button" /></div>
                 </form>
             {% elif search %}
                 {{ search }}
